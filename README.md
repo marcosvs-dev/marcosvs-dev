@@ -1,52 +1,90 @@
-<div data-importer="image" align="center">
-  <img data-importer="image" height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+<!-- ===================================================
+     README DE PERFIL · Marcos Vinícius (marcosvs-dev)
+     Foco: Front-end Developer & Web Designer
+     =================================================== -->
 
-###
+<!-- BANNER (feito no Canva · 1280x320) -->
+<p align="center">
+  <img src="./assets/banner.png" alt="Marcos Vinícius · Front-end Developer & Web Designer" width="100%">
+</p>
 
-<div data-importer="socials" align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Behance&logo=behance&label=&color=1769ff&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="behance logo"  />
-</div>
+<!-- APRESENTAÇÃO CURTA -->
+<h3 align="center">
+  Eu desenho a interface e escrevo o código que a coloca no ar.
+</h3>
 
-###
+<p align="center">
+  <img src="https://img.shields.io/badge/Front--end-0A66C2?style=for-the-badge" alt="Front-end">
+  <img src="https://img.shields.io/badge/Web%20Design-1F6FEB?style=for-the-badge" alt="Web Design">
+  <img src="https://img.shields.io/badge/Landing%20Pages-0D1117?style=for-the-badge&logo=github" alt="Landing Pages">
+  <img src="https://img.shields.io/badge/Forquilha%20--%20CE-0D1117?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Localização">
+</p>
 
-<h1 data-importer="text" align="center">Olá 👋 Tudo bem?</h1>
+---
 
-###
+## Sobre mim
 
-<h3 data-importer="text" align="left">Sobre mim</h3>
+Sou **Tecnólogo em Análise e Desenvolvimento de Sistemas** e **Técnico em Informática**.
+Meu foco é criar **sites e landing pages** com visual moderno, responsivos e pensados
+para converter visitantes em clientes.
 
-###
+- 🎨 Projeto o layout no **Figma** e transformo em código com **HTML, CSS e JavaScript**
+- 🌐 Experiência com **WordPress + Elementor** e design digital
+- 🛠️ Base sólida em suporte de TI, redes e manutenção
+- 📚 Estudando constantemente para evoluir no front-end
 
-<p data-importer="text" align="left">Meu nome é Marcos Vinicius. Sou desenvolvedor front-end e web designer, com formação em Análise e Desenvolvimento de Sistemas e curso técnico em Informática.<br><br>Gosto de transformar ideias em interfaces limpas, responsivas e fáceis de usar.<br><br>🎯 Em busca da minha primeira oportunidade como desenvolvedor front-end, remoto ou presencial.<br><br>💻 Desenvolvo sites e landing pages com foco em design e boa experiência de uso<br>🎨 Crio layouts no Figma e coloco no ar com código limpo e organizado<br>📱 Priorizo responsividade: o site precisa funcionar bem em qualquer tela<br>📚 Estou sempre estudando e evoluindo, um projeto de cada vez<br>🤝 Aberto a oportunidades e parcerias na área de front-end</p>
+---
 
-###
+## Tecnologias
 
-<h3 data-importer="text" align="left">🛠 Eu programo com</h3>
+**Desenvolvimento**
 
-###
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Desenvolvimento">
+</p>
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="40" alt="wordpress logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="40" alt="photoshop logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-</div>
+**Design & Ferramentas**
 
-###
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,git,github,vscode,wordpress,photoshop,illustrator&theme=dark" alt="Ferramentas">
+</p>
 
-<h3 data-importer="text" align="left">🔥   My Stats :</h3>
+**Em evolução:** React · TypeScript · Tailwind CSS
 
-###
+---
+
+## Projetos em destaque
+
+<!-- Os projetos "pinned" do perfil mostram os repositórios.
+     Aqui, um resumo do que você já construiu: -->
+
+| Projeto | Descrição |
+|---|---|
+| 💈 **Felps Barbearia** | Plataforma web para barbearia local |
+| 🥗 **LP Nutricionista** | Landing page com foco em conversão via WhatsApp |
+| ✨ **LP Estética** | Landing page premium para medicina estética |
+| 🛍️ **E-commerce Moda Masculina** | Loja virtual com painel administrativo |
+
+> Fixe no perfil os 4–6 repositórios mais bonitos (botão **"Customize your pins"**).
+
+---
+
+## Contato
+
+<p>
+  <a href="https://www.linkedin.com/in/marcos-vin%C3%ADcius-sousa-131179239/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://www.behance.net/marcosvincius85">
+    <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance">
+  </a>
+  <a href="mailto:marcosvinicius202014@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+</p>
+
+<!-- ESTATÍSTICAS (opcional, deixa o perfil mais vivo) -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=marcosvs-dev&show_icons=true&theme=github_dark&hide_border=true" alt="Estatísticas" height="150">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcosvs-dev&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens" height="150">
+</p>

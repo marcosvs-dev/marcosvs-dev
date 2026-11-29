@@ -1,3 +1,5 @@
+<img width="2064" height="512" alt="banner png" src="https://github.com/user-attachments/assets/0f2efe9d-fbb1-4311-b9e1-304545fd4b3e" />![Uploading banner.png.png…]()
+
 <!-- ===================================================
      README DE PERFIL · Marcos Vinícius (marcosvs-dev)
      Foco: Front-end Developer & Web Designer

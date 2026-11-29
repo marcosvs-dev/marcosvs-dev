@@ -1,77 +1,97 @@
-<img width="2064" height="512" alt="banner png" src="https://github.com/user-attachments/assets/0f2efe9d-fbb1-4311-b9e1-304545fd4b3e" />![Uploading banner.png.png…]()
+<!-- ======================================================
+     README DE PERFIL · Marcos Vinícius
+     Front-end Developer · Web Designer
+     Paleta: ciano #00E5FF · azul-escuro #0B1F3A · cinza #B8C4D6
+     ====================================================== -->
 
-<!-- ===================================================
-     README DE PERFIL · Marcos Vinícius (marcosvs-dev)
-     Foco: Front-end Developer & Web Designer
-     =================================================== -->
-
-<!-- BANNER (feito no Canva · 1280x320) -->
+<!-- BANNER (Canva · 1280x320 · arquivo: assets/banner.png) -->
 <p align="center">
-  <img src="./assets/banner.png" alt="Marcos Vinícius · Front-end Developer & Web Designer" width="100%">
+  <img src="./assets/banner.png" alt="Marcos Vinícius · Front-end Developer e Web Designer" width="100%">
 </p>
 
-<!-- APRESENTAÇÃO CURTA -->
-<h3 align="center">
-  Eu desenho a interface e escrevo o código que a coloca no ar.
-</h3>
-
+<!-- FRASES ANIMADAS (troque ou apague as linhas em "lines") -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Front--end-0A66C2?style=for-the-badge" alt="Front-end">
-  <img src="https://img.shields.io/badge/Web%20Design-1F6FEB?style=for-the-badge" alt="Web Design">
-  <img src="https://img.shields.io/badge/Landing%20Pages-0D1117?style=for-the-badge&logo=github" alt="Landing Pages">
-  <img src="https://img.shields.io/badge/Forquilha%20--%20CE-0D1117?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Localização">
+  <a href="https://github.com/marcosvs-dev">
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3000&pause=1200&color=00E5FF&center=true&vCenter=true&width=620&lines=Eu+desenho+a+interface.;E+escrevo+o+código+que+a+coloca+no+ar.;Do+Figma+ao+código." alt="Frases animadas">
+  </a>
 </p>
 
----
+<!-- SELOS DE POSICIONAMENTO -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Front--end-00E5FF?style=flat-square&labelColor=0B1F3A&logoColor=0B1F3A" alt="Front-end">
+  <img src="https://img.shields.io/badge/Web%20Design-00E5FF?style=flat-square&labelColor=0B1F3A" alt="Web Design">
+  <img src="https://img.shields.io/badge/Landing%20Pages-00E5FF?style=flat-square&labelColor=0B1F3A" alt="Landing Pages">
+  <img src="https://img.shields.io/badge/Forquilha%20·%20CE-0B1F3A?style=flat-square&logo=googlemaps&logoColor=00E5FF" alt="Forquilha, CE">
+</p>
 
-## Sobre mim
+<br>
+
+<!-- ======================== SOBRE ======================== -->
+## 👋 Sobre mim
 
 Sou **Tecnólogo em Análise e Desenvolvimento de Sistemas** e **Técnico em Informática**.
-Meu foco é criar **sites e landing pages** com visual moderno, responsivos e pensados
-para converter visitantes em clientes.
+Crio **sites e landing pages** com visual moderno e layout responsivo,
+cuidando tanto do **design** quanto do **código**.
 
-- 🎨 Projeto o layout no **Figma** e transformo em código com **HTML, CSS e JavaScript**
-- 🌐 Experiência com **WordPress + Elementor** e design digital
-- 🛠️ Base sólida em suporte de TI, redes e manutenção
-- 📚 Estudando constantemente para evoluir no front-end
+<!-- Linhas curtas e diretas, só com o que é real -->
+- 🎨 Projeto interfaces no **Figma** e desenvolvo com **HTML, CSS e JavaScript**
+- 🌐 Experiência com **WordPress** e **Elementor**
+- 🧩 Base em suporte de TI, redes e manutenção de computadores
+- 🇺🇸 Inglês intermediário
 
----
+<br>
 
-## Tecnologias
+<!-- ===================== COMO EU TRABALHO ===================== -->
+## ⚙️ Do Figma ao código
 
-**Desenvolvimento**
+| Etapa | O que eu faço |
+|:--|:--|
+| **1 · Design** | Layout e interface no Figma |
+| **2 · Código** | HTML semântico, CSS e JavaScript |
+| **3 · Responsivo** | Adaptação para celular, tablet e desktop |
+| **4 · Entrega** | Revisão final e publicação |
+
+<br>
+
+<!-- ======================= TECNOLOGIAS ======================= -->
+## 🛠️ Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Desenvolvimento">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
 </p>
-
-**Design & Ferramentas**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,git,github,vscode,wordpress,photoshop,illustrator&theme=dark" alt="Ferramentas">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress">
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </p>
 
-**Em evolução:** React · TypeScript · Tailwind CSS
+<p>
+  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Photoshop">
+  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" alt="Illustrator">
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva">
+</p>
 
----
+<br>
 
-## Projetos em destaque
+<!-- ====================== ESTATÍSTICAS ====================== -->
+<!-- Cores no mesmo padrão do banner (ciano + azul-escuro) -->
+## 📊 No GitHub
 
-<!-- Os projetos "pinned" do perfil mostram os repositórios.
-     Aqui, um resumo do que você já construiu: -->
+<p align="center">
+  <img height="160" alt="Estatísticas"
+    src="https://github-readme-stats.vercel.app/api?username=marcosvs-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=B8C4D6">
+  <img height="160" alt="Linguagens mais usadas"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcosvs-dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=B8C4D6">
+</p>
 
-| Projeto | Descrição |
-|---|---|
-| 💈 **Felps Barbearia** | Plataforma web para barbearia local |
-| 🥗 **LP Nutricionista** | Landing page com foco em conversão via WhatsApp |
-| ✨ **LP Estética** | Landing page premium para medicina estética |
-| 🛍️ **E-commerce Moda Masculina** | Loja virtual com painel administrativo |
+<br>
 
-> Fixe no perfil os 4–6 repositórios mais bonitos (botão **"Customize your pins"**).
-
----
-
-## Contato
+<!-- ======================== CONTATO ======================== -->
+## 📬 Vamos conversar
 
 <p>
   <a href="https://www.linkedin.com/in/marcos-vin%C3%ADcius-sousa-131179239/">
@@ -81,12 +101,11 @@ para converter visitantes em clientes.
     <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance">
   </a>
   <a href="mailto:marcosvinicius202014@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+    <img src="https://img.shields.io/badge/E--mail-00E5FF?style=for-the-badge&logo=gmail&logoColor=0B1F3A" alt="E-mail">
   </a>
 </p>
 
-<!-- ESTATÍSTICAS (opcional, deixa o perfil mais vivo) -->
+<!-- RODAPÉ -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=marcosvs-dev&show_icons=true&theme=github_dark&hide_border=true" alt="Estatísticas" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcosvs-dev&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens" height="150">
+  <sub>Feito com HTML, CSS e muito café ☕</sub>
 </p>

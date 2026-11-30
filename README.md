@@ -1,3 +1,4 @@
+<img width="2064" height="512" alt="banner png" src="https://github.com/user-attachments/assets/7fc82b5c-f104-4b0b-881d-bb9ef46a563c" />
 <!-- ======================================================
      README DE PERFIL · Marcos Vinícius
      Estrutura mantida do perfil atual + banner no topo
